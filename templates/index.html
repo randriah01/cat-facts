@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>API Monitoring Dashboard</title>
+    <link rel="stylesheet"
+     href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+</head>
+
+<body class="container mt-4">
+
+<h1>📊 API Monitoring - CatFact</h1>
+
+<div class="mb-4">
+    <h4>Disponibilité : {{ availability }} %</h4>
+    <h4>Temps moyen de réponse : {{ avg_response }} sec</h4>
+</div>
+
+<div>
+    {{ table|safe }}
+</div>
+
+</body>
+</html>
